@@ -17,5 +17,11 @@ Aplikasi CLI berbasis Python untuk mengambil dan menampilkan informasi detail al
 ## Cara Instalasi & Menjalankan Aplikasi
 1. Clone repositori ini:
    ```bash
-   git clone <URL_REPO_GITHUB_KALIAN>
-   cd netcommit-ip-lookup
+   git clone https://github.com/ribby-hub/netcommit_ip_lookup.git
+cd netcommit_ip_lookup
+
+
+## Anggota Tim Net Commit
+- Ribby (Lead Developer)
+- Musa (Testing & Data)
+- RS / Ilham (Documentation & QA)
